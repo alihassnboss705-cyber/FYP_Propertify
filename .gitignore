@@ -1,0 +1,5 @@
+realestate/node_modules/
+vendor/
+realestate/vendor/
+*.log
+realestate/storage/logs/
